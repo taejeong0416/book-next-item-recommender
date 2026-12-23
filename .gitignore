@@ -1,0 +1,12 @@
+archive/
+data/*
+!data/PUT_DATA_HERE.txt
+docs/submission_sample.csv
+results/
+submissions/cache/
+submissions/pending/
+submissions/submitted/
+*.npy
+*.npz
+*.pt
+__pycache__/

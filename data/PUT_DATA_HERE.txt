@@ -1,0 +1,1 @@
+interactions.csv, books.csv, reviews.csv를 이 폴더에 이름 그대로 둔다.
